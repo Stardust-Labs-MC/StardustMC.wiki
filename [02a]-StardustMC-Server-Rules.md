@@ -20,4 +20,4 @@ If you are messaging while in a call/voice chat with a group of friends, please 
 Repeatedly sending the same message multiple times within a short span will result in you being temporarily muted.
 
 ## No griefing, hacking, duping, or otherwise gaining an unfair advantage.
-This list is long and a separate page will have to be made.
+This list is long and a separate page will have to be made. You can find the page, [here](https://github.com/Stardust-Labs-MC/StardustMC/wiki/%5B02b%5D-Clarification-on-Exploits,-Griefing,-and-Spamming).
