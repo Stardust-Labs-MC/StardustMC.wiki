@@ -1,4 +1,4 @@
-![StardustMC Title Logo Thingy](https://github.com/aisukuma/github-testing-wiki/assets/22802219/ddf06127-d60b-4e16-a301-d2052fb5b671)
+![Logo3](https://github.com/Stardust-Labs-MC/StardustMC/assets/22802219/c332b31b-fa3f-4053-9d03-25df5aeb23ca)
 
 ***
 
