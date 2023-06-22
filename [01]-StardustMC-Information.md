@@ -8,9 +8,31 @@ Server is running on version: `1.19.4`
 
 Required Bedrock version to join StardustMC: `latest`
 
+**Daily Server Restart:** 12 AM EST | 4 PM UTC
+
 Server Location: `Ashburn, VA, USA`
 
 [Test your ping here!](https://bloom.host/locations/) (Look for your ping under `Ashburn, VA (US)`.
+
+# World Border Sizes
+
+## The Overworld
+
+120k x 120k blocks (-60,000 to 60,000)
+
+## The Nether
+
+60k by 60k blocks (-30,000 to 30,000)
+
+## The End (Locked as of June 21st, 2023)
+
+60k by 60k blocks (-30,000 to 30,000)
+
+# Recommended but Optional Resource Packs
+
+[Incendium Optional Resource Pack](https://modrinth.com/resourcepack/incendium-optional-resourcepack)
+
+[Omni-Biome Name Fix](https://modrinth.com/resourcepack/stardust-biome-name-fix) (If you are using a mod that display biome names)
 
 # Basic FAQ
 
@@ -20,7 +42,7 @@ Server Location: `Ashburn, VA, USA`
 
 **Q: Are minimaps allowed? Will there be a live map?**
 
-**A:** Normal client-side minimaps are allowed. Yes! You can find the live map here:
+**A:** Normal client-side minimaps are allowed. And yes, there will be a live map this season! You can find the live map here:
 
 **Q:** 
 
