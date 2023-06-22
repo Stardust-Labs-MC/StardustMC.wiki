@@ -5,8 +5,6 @@
 4. No spamming. No excessive or directed profanity.
 5. No griefing, hacking, duping, or otherwise gaining an unfair advantage. This list is non-exclusive.
 
-It's that simple. Don't be a dingle to others.
-
 ## Respect others
 It's that simple. Don't be a dingle towards others.
 
