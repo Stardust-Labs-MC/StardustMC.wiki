@@ -181,7 +181,7 @@ This is how custom heads are obtainable in StardustMC for this season. Below are
 
 ![Step 1](step1.png)
 
-2. Go to [Minecraft Heads](https://minecraft-heads.com/custom-heads)and find your desired head. Scroll to the bottom of that head's page to where it says "Other", and copy the Value.
+2. Go to [Minecraft Heads](https://minecraft-heads.com/custom-heads) and find your desired head. Scroll to the bottom of that head's page to where it says "Other", and copy the Value.
 
 ![Step 2a](step2a.png)
 ![Step 2b](step2b.png)
