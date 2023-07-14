@@ -3,8 +3,8 @@
 
 **StardustMC Season 2**
 * [Basic Server Info](https://github.com/Stardust-Labs-MC/StardustMC/wiki/%5B01%5D-Information)
-* [Rules](https://github.com/Stardust-Labs-MC/StardustMC/wiki/%5B02a%5D-Server-Rules)
+* [Rules](https://github.com/Stardust-Labs-MC/StardustMC/wiki/%5B02%5D-Server-Rules)
 * [Datapacks](https://github.com/Stardust-Labs-MC/StardustMC/wiki/%5B03%5D-Datapack-List)
-* [Shopping District](https://github.com/Stardust-Labs-MC/StardustMC/wiki/%5B03%5D-Flipside-Flopside-Shopping-District)
+* [Shopping District](https://github.com/Stardust-Labs-MC/StardustMC/wiki/%5B04%5D-Flipside-Flopside-Shopping-District)
 * Plugins
 
