@@ -150,7 +150,7 @@ Unlike Structory, this pack adds tons of new villages to explore and enhance the
 
 [**"Wiki"**](https://www.curseforge.com/minecraft/mc-mods/choicetheorems-overhauled-village/screenshots)
 
-## Towns & Towers
+## [Towns & Towers](https://www.planetminecraft.com/data-pack/towns-amp-towers-structure-overhaul/)
 Similar to ChoiceTheorem's Overhauled Villages, many villages are added, as well as pillager outposts and boats.
 
 [**Wiki**](https://imgur.com/a/CCZbqMn)
@@ -178,19 +178,24 @@ This is how custom heads are obtainable in StardustMC for this season. Below are
 <summary>Painting Table Instructions</summary>
 
 1. Upgrade a Mason villager to the master level, which unlocks the Painting Table trade for 8 emeralds.
+
 ![Step 1](step1.png)
 
 2. Go to [Minecraft Heads](https://minecraft-heads.com/custom-heads)and find your desired head. Scroll to the bottom of that head's page to where it says "Other", and copy the Value.
+
 ![Step 2a](step2a.png)
 ![Step 2b](step2b.png)
 
 3. Paste the value into a Book and Quill (no need to sign it).
+
 ![Step 3](step3.png)
 
 4. Open the Painting Table, and place one of each blue, yellow, and red dyes. Insert the book you wrote a value into, and then *any* head you'd like to "paint" over. :heavy_exclamation_mark:
+
 ![Step 4](step4.png)
 
 5. Enjoy your new head! Feel free to break your Painting Table if you'd like, it will stay as a Painting Table.
+
 ![Step 5](step5.png)
 
 </details>
