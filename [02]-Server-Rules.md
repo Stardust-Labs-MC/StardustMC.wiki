@@ -20,10 +20,7 @@ If you are messaging while in a call/voice chat with a group of friends, please 
 Repeatedly sending the same message multiple times within a short span will result in you being temporarily muted.
 
 ## No griefing, hacking, duping, or otherwise gaining an unfair advantage.
-This list is long and a separate page will have to be made. You can find the page, [here](https://github.com/Stardust-Labs-MC/StardustMC/wiki/%5B02b%5D-Clarification-on-Exploits,-Griefing,-and-Spamming).
-
-# Exploits/Mods/Glitches
-This list clarifies what is and what is not allowed in the StardustMC server:
+Below is a __non-exclusive__ list of what is and what is not allowed on StardustMC. This means that even if it is not listed, it can still be prohibited or allowed! If you are unsure, ask a Stardust MC Mod for clarification. 
 
 ### Allowed
 * Minimap mods
@@ -40,7 +37,7 @@ This list clarifies what is and what is not allowed in the StardustMC server:
 * Freecam*
   * *Usage of Freecam is only allowed for getting different perspectives, screenshots, or zooming out.
 
-### Not allowed
+### Prohibited
 * Duping items and blocks
   * Examples: Gravity block duping using end portals (sand/gravel/concrete powder/anvils/dragon egg)
 * X-Ray
@@ -51,19 +48,13 @@ This list clarifies what is and what is not allowed in the StardustMC server:
 * Hacked clients
 * Movement, fly, speed hacks
 
-### Sometimes Allowed
-* Anything not listed will be in this category. Ask a Stardust MC Mod if you think something is an exploit.
+### Griefing
+If a player is suspected of griefing, please report it to and available StardustMC Security or StardustMC Mod. Griefing can include either of the minor or major categories.
 
-# Griefing
-If a player is suspected of griefing, please report it to and available StardustMC Security or StardustMC Mod. I (Kuma), will classify griefing in two categories: major and minor.
+- Major Griefing: lava-casting, water-casting, tnt someone's base/farm, spawn-trapping players from portals
+- Minor Griefing: causing small destruction towards a player's base/farm
 
-### Major Griefing
-Such examples of major griefing include: lava-casting, water-casting, tnt someone's base/farm, spawn-trapping players from portals
-
-### Minor Griefing
-Such examples of minor griefing include: causing small destruction towards a player's base/farm
-
-# Spamming
-* If you are messaging while in a call/voice chat with a group of friends, please moderate how many messages you send through the game chat.
-* Otherwise it is okay to chat in-game if you are in a call/voice chat.
-Repeatedly sending the same message multiple times within a short span will result in you being temporarily muted.
+### Spamming
+- It is okay to chat in-game if you are in a call/voice chat. However, please moderate how many messages you send so it doesn't negatively affect other players.
+- Unrelated advertising is not allowed.
+- Repeatedly sending the same message multiple times within a short span will result in you being temporarily muted.
