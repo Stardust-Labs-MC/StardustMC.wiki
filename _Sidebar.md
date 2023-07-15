@@ -7,5 +7,3 @@
 * [Datapacks](https://github.com/Stardust-Labs-MC/StardustMC/wiki/%5B03%5D-Datapack-List)
 * [Plugins](https://github.com/Stardust-Labs-MC/StardustMC/wiki/%5B04%5D-Plugin-List)
 * [Shopping District](https://github.com/Stardust-Labs-MC/StardustMC/wiki/%5B05%5D-Shopping-District)
-* Plugins
-
