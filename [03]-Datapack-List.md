@@ -37,9 +37,9 @@ StardustMC has a ton of random QoL changes - they are from Vanilla Refresh! See 
 
 - Special Head Equipment :x: :heavy_exclamation_mark:
 
-- Low Health Sound Effect :white_check_mark:
+- Low Health Sound Effect :heavy_check_mark:
 
-- Joins/Exits Sound Effects :white_check_mark:
+- Joins/Exits Sound Effects :heavy_check_mark:
 
 - First Join Chat Message :x:
 
@@ -51,25 +51,25 @@ StardustMC has a ton of random QoL changes - they are from Vanilla Refresh! See 
 
 - Mob Health Display :x: :heavy_exclamation_mark:
 
-- Spyglass Mob Info :white_check_mark:
+- Spyglass Mob Info :heavy_check_mark:
 
-- Wither Head Drop :white_check_mark:
+- Wither Head Drop :heavy_check_mark:
 
-- Homing Experience Orbs :white_check_mark:
+- Homing Experience Orbs :heavy_check_mark:
 
 - Wings of the Dragon :x:
 
 - Renewable Dragon Eggs :x: :heavy_exclamation_mark:
 
-- Extra Loyal Tridents :white_check_mark:
+- Extra Loyal Tridents :heavy_check_mark:
 
 - Hidden Stands and Frames :x: :heavy_exclamation_mark:
 
-- Better Baby Zombies :white_check_mark:
+- Better Baby Zombies :heavy_check_mark:
 
 - Better Armor Stands :x: :heavy_exclamation_mark:
 
-- Item Sparkle :white_check_mark:
+- Item Sparkle :heavy_check_mark:
 
 - Announce Death Stats :x: :heavy_exclamation_mark:
 
@@ -77,7 +77,7 @@ StardustMC has a ton of random QoL changes - they are from Vanilla Refresh! See 
 
 - Global Death Sound Effect :x:
 
-- Totems in the Void :white_check_mark:
+- Totems in the Void :heavy_check_mark:
 
 - Lingering Death Drops :x: :heavy_exclamation_mark:
 
@@ -89,17 +89,17 @@ StardustMC has a ton of random QoL changes - they are from Vanilla Refresh! See 
 
 - Belowname Display :x: :heavy_exclamation_mark:
 
-- Drop Ladder :white_check_mark:
+- Drop Ladder :heavy_check_mark:
 
 - Loop Jukebox Disc :x:
 
-- Improved Block Animations :white_check_mark:
+- Improved Block Animations :heavy_check_mark:
 
 - Crops XP :x: :heavy_exclamation_mark:
 
 - Dynamic Hand Lighting :x:
 
-- Path Sprinting :white_check_mark:
+- Path Sprinting :heavy_check_mark:
 
 - Exploding Blast Furnace :x: (or is it...)
 
@@ -107,23 +107,23 @@ StardustMC has a ton of random QoL changes - they are from Vanilla Refresh! See 
 
 - Recovery Coords :x: :heavy_exclamation_mark:
 
-- Readable Clocks :white_check_mark: (realistic)
+- Readable Clocks :heavy_check_mark: (realistic)
 
-- Compass Coords :white_check_mark:
+- Compass Coords :heavy_check_mark:
 
-- Echo Shard Silence :white_check_mark:
+- Echo Shard Silence :heavy_check_mark:
 
 - Marked Command Blocks :x:
 
-- Party Cake :white_check_mark:
+- Party Cake :heavy_check_mark:
 
-- Anvil Grinding :white_check_mark:
+- Anvil Grinding :heavy_check_mark:
 
-- Day Counter :white_check_mark:
+- Day Counter :heavy_check_mark:
 
-- Subtitle Major Events :white_check_mark:
+- Subtitle Major Events :heavy_check_mark:
 
-- Subtitle Biome Discovery :white_check_mark:
+- Subtitle Biome Discovery :heavy_check_mark:
 
 - Chat Tips :x:
 
@@ -131,9 +131,9 @@ StardustMC has a ton of random QoL changes - they are from Vanilla Refresh! See 
 
 - Viewable Gamerules :x:
 
-- TNT Explosions :white_check_mark: :heavy_exclamation_mark:
+- TNT Explosions :heavy_check_mark: :heavy_exclamation_mark:
 
-- End Crystal Explosions :white_check_mark: :heavy_exclamation_mark:
+- End Crystal Explosions :heavy_check_mark: :heavy_exclamation_mark:
 
 </details>
 
