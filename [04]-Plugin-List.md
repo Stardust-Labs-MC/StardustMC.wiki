@@ -98,6 +98,10 @@ Players don't interact with these plugins as much, but they are vital for the ad
 
 ## [PaperTweaks](https://www.spigotmc.org/resources/paper-tweaks-vanilla-tweaks-replacement.81288/)
 
+## [Pl3xMap Banners](https://modrinth.com/plugin/pl3xmap-banners)
+
+## [Pl3xMap Claims](https://modrinth.com/plugin/pl3xmap-claims)
+
 ## [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/)
 
 ## [ProtocolLib](https://www.spigotmc.org/resources/protocollib.1997/)
@@ -115,3 +119,5 @@ Players don't interact with these plugins as much, but they are vital for the ad
 ## [Voicechat Interaction Paper](https://github.com/iGalaxyYT/voicechat-interaction-paper)
 
 ## [WorldGuard](https://enginehub.org/worldguard)
+
+## [WorldGuard Extra Flags](https://www.spigotmc.org/resources/worldguard-extra-flags.4823/)
