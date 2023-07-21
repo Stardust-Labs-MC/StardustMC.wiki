@@ -155,6 +155,11 @@ Similar to ChoiceTheorem's Overhauled Villages, many villages are added, as well
 
 [**Wiki**](https://imgur.com/a/CCZbqMn)
 
+## [Refined Advancements](https://www.planetminecraft.com/data-pack/refined-advancements/)
+Better connects the Vanilla advancements and adds some new helpful ones of its own.
+
+[**Wiki**](https://modrinth.com/datapack/refined-advancements)
+
 ## Kuma's Bear Necessities
 Some custom tweaks for the server. See below for the full list.
 
