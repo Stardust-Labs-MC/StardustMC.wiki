@@ -6,7 +6,7 @@
 * [Rules](https://github.com/Stardust-Labs-MC/StardustMC/wiki/%5B02%5D-Server-Rules)
 * [Datapacks](https://github.com/Stardust-Labs-MC/StardustMC/wiki/%5B03%5D-Datapack-List)
 * [Plugins](https://github.com/Stardust-Labs-MC/StardustMC/wiki/%5B04%5D-Plugin-List)
-* Basics
+* [Basic Commands](https://github.com/Stardust-Labs-MC/StardustMC/wiki/%5B05%5D-Basic-Commands)
 * [Claiming](https://github.com/Stardust-Labs-MC/StardustMC/wiki/%5B06%5D-Claiming)
 * [Shopping District](https://github.com/Stardust-Labs-MC/StardustMC/wiki/%7B05%5D-Shopping-District)
 * [Discord/Chat](https://github.com/Stardust-Labs-MC/StardustMC/wiki/%5B08%5D-Discord-and-Chat)
