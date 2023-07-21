@@ -10,3 +10,4 @@
 * [Claiming](https://github.com/Stardust-Labs-MC/StardustMC/wiki/%5B06%5D-Claiming)
 * [Shopping District](https://github.com/Stardust-Labs-MC/StardustMC/wiki/%7B05%5D-Shopping-District)
 * [Discord/Chat](https://github.com/Stardust-Labs-MC/StardustMC/wiki/%5B08%5D-Discord-and-Chat)
+* [Donator Perks](https://github.com/Stardust-Labs-MC/StardustMC/wiki/%5B09%5D-Donator-Perks)
