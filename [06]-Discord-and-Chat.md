@@ -39,7 +39,7 @@ In StardustMC, you can type certain chat messages to interact with other players
 | [inv] | Shows your Inventory in the chat |
 | [item] | Shows just the item you are holding in your Mainhand in the chat |
 | [loohpjames] | Links you to the website of this plugin's developer (InteractiveChat) |
-| [match:<Text>] | Pretty-prints the message (replace `<Text>`) in the chat |
+| [match:\<Text>] | Pretty-prints the message (replace `<Text>`) in the chat |
 | [money] | Shows your balance (★) in the chat |
 | [ping] | Shows your ping in the chat |
 | [pos] | Shows your coords in the chat |
