@@ -1,6 +1,6 @@
 # Donator Perks
 
-As a thank you for being subscribed to the [Stardust Labs' Patreon](https://www.patreon.com/stardustlabs) or [StardustMC Ko-Fi](), we have provided a couple extra perks, such as cosmetics! This also applies to people who have supported via the [Stardust Labs Ko-Fi](https://ko-fi.com/stardustlabs) page.
+As a thank you for being subscribed to the [Stardust Labs' Patreon](https://www.patreon.com/stardustlabs) or [StardustMC Ko-Fi](https://ko-fi.com/kumatose_bear), we have provided a couple extra perks, such as cosmetics! This also applies to people who have supported via the [Stardust Labs Ko-Fi](https://ko-fi.com/stardustlabs) page.
 
 - Fancy role representing your patron level
 - Change your nickname with `/nick`
