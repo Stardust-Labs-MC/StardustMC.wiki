@@ -7,12 +7,12 @@ As a thank you for being subscribed to the [Stardust Labs' Patreon](https://www.
 - Ride other players with `/ride` and `/shakeitoff`
 - Request an Image Frame (see image at bottom of page)
 - Custom pets
- - 1 max: Blaze, Sentry, Donator
- - 2 max: Inferno, Overlord
- - 3 max: Undying, Flamekeeper
+  - 1 max: Blaze, Sentry, Donator
+  - 2 max: Inferno, Overlord
+  - 3 max: Undying, Flamekeeper
 - Custom disc request
- - 1 request: Undying
- - 2 requests: Flamekeeper
+  - 1 request: Undying
+  - 2 requests: Flamekeeper
 
 *Example of an Image Frame*
 ![Maxwell](patron_imageframe.png)
