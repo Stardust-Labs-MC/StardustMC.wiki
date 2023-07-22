@@ -4,6 +4,7 @@
 **StardustMC Season 2**
 * [Basic Server Info](https://github.com/Stardust-Labs-MC/StardustMC/wiki/%5B01%5D-Information)
 * [Rules](https://github.com/Stardust-Labs-MC/StardustMC/wiki/%5B02%5D-Server-Rules)
+* [The Network]()
 * [Datapacks](https://github.com/Stardust-Labs-MC/StardustMC/wiki/%5B03%5D-Datapack-List)
 * [Plugins](https://github.com/Stardust-Labs-MC/StardustMC/wiki/%5B04%5D-Plugin-List)
 * [Basic Commands](https://github.com/Stardust-Labs-MC/StardustMC/wiki/%5B05%5D-Basic-Commands)

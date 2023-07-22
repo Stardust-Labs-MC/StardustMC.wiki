@@ -1,5 +1,8 @@
 # Datapack List
 
+## 1.20 Experimental Datapack
+Since the server is running in 1.19.4, this datapack allows some of 1.20's features to be obtainable. Things that are *not* obtainable include some Armor Trims, Sniffers, Suspicious Gravel/Sand, and Trail Ruins. Things like Hanging Signs, Cherry wood, Bamboo wood, and etc are available! As a hint, the Wandering Trader can sell Cherry Saplings.
+
 ## [Terralith](https://www.planetminecraft.com/data-pack/terralith-overworld-evolved-100-biomes-caves-and-more/)
 Most of the custom biomes found in the overworld on StardustMC will be from Terralith!
 

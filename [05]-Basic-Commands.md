@@ -13,3 +13,8 @@ You may notice that you only have 1 home. That is intended! If you want more, yo
 ## Teleportation
 
 If you wanted to start a base with friends, but was worried when the [RTP](#random-teleport) brought you all to random locations, don't fret! You can teleport to your friends using `/tpa [username]`. This will send a request to them, which they can either accept with `/tpaccept` or deny with `tpdeny`. Alternatively, you send send a request for a friend to teleport to you by using `/tpahere [username]`.
+
+## Misc
+
+- Use `/afk` to toggle your AFK status
+- `/pl3xmap` gives a link to the live server map

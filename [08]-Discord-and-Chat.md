@@ -45,3 +45,9 @@ In StardustMC, you can type certain chat messages to interact with other players
 | [pos] | Shows your coords in the chat |
 | [time] | Shows the real life time of the *server* in the chat |
 | @\<user> | "Pings" the user in Minecraft (not Discord) with a little sound |
+
+## Voice Chat
+
+StardustMC has a completely optional in game voice chat installed! To use it, install the [Simple Voice Chat](https://modrinth.com/plugin/simple-voice-chat) mod onto your client. In game, push `v` to open the GUI and use it!
+
+This mod is also how we get the custom music discs working. If you'd like to hear them, you must have the mod enabled!

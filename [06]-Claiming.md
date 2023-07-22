@@ -2,8 +2,8 @@
 
 Once you start building your new base, you may want to claim it to protect it from other players! In StardustMC Season 2, we use **GriefDefender** to manage claims. Here's how to get started:
 
-1. Obtain a Golden Shovel. While holding it, it will tell you how many claim blocks you have.
-2. With the shovel, select the two corners (left or right click) you wish to claim. You will now own the claim, which automatically stretches from the void to height limit.
+1a. Obtain a Golden Shovel. While holding it, it will tell you how many claim blocks you have. Alternatively (especially for Bedrock players), do `/claim`.
+2. With the shovel (or hand if using the command), select the two corners (left or right click) you wish to claim. You will now own the claim, which automatically stretches from the void to height limit. If you wish to visualize the claim, right click the area with a stick.
 
 *Seeing the claim visualization after being freshly created*
 ![Creating a Claim](claiming_creation.png)
