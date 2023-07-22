@@ -17,4 +17,5 @@ If you wanted to start a base with friends, but was worried when the [RTP](#rand
 ## Misc
 
 - Use `/afk` to toggle your AFK status
+  - You can also give a reason for your AFK status to show on Discord! Just type a reason after `/afk`. Example: `/afk Going to get water`
 - `/pl3xmap` gives a link to the live server map

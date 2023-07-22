@@ -1,4 +1,4 @@
-![Logo3](https://github.com/Stardust-Labs-MC/StardustMC/assets/22802219/c332b31b-fa3f-4053-9d03-25df5aeb23ca)
+![title002withstroke](https://github.com/Stardust-Labs-MC/StardustMC/assets/22802219/51c82966-f005-4d41-a2ff-69747ad78ee2)
 
 ***
 
