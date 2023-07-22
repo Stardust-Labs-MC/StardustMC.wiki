@@ -95,6 +95,8 @@ Gamemode 4 provides a *ton* of new content and QoL, all while sticking to a Vani
 
 </details>
 
+[**"Wiki"**](https://wiki.gm4.co/wiki/Main_Page)
+
 ## [Incendium](https://www.planetminecraft.com/data-pack/incendium-nether-expansion)
 
 If you stumble upon some wild biomes, structures, items, or mobs in the nether, chances are it's Incendium.
