@@ -8,7 +8,7 @@ Server is running on version: `1.19.4`
 
 Required Bedrock version to join StardustMC: `latest`
 
-**Daily Server Restart:** 12 AM EST | 4 PM UTC
+**Daily Server Restarts:** 12 AM & 12 PM Eastern Time | 4 AM & 4 PM UTC
 
 Server Location: `Ashburn, VA, USA`
 
@@ -18,7 +18,7 @@ Server Location: `Ashburn, VA, USA`
 
 ## The Overworld
 
-120k x 120k blocks (-60,000 to 60,000)
+100k x 100k blocks (-60,000 to 60,000)
 
 ## The Nether
 
