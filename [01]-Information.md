@@ -4,7 +4,7 @@ Java/Bedrock IP: `IP goes here`
 
 Bedrock Port: `------`
 
-Server is running on version: `1.19.4`
+Server is running on version: `1.19.4` (players on `1.20+` can also connect!)
 
 Required Bedrock version to join StardustMC: `latest`
 
