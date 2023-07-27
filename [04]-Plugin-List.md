@@ -217,6 +217,10 @@ An add-on for [Pl3xMap](#pl3xmap) that allows for claims to show on the live map
 
 PAPI is an essential plugin, which allows for using variables from 1 plugin to another.
 
+## [PLAN](https://www.spigotmc.org/resources/plan-player-analytics.32536/)
+
+PLAN gives us an excellent player analytics dashboard, where we can view players and server statistics.
+
 ## [ProtocolLib](https://www.spigotmc.org/resources/protocollib.1997/)
 
 ProtocolLib is another essential plugin that helps out with the Minecraft protocol and provides packet wrappers.
