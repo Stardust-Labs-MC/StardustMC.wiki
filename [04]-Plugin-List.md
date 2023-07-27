@@ -142,9 +142,13 @@ CMILIB is simply the required library for [CMI](#cmi).
 
 CommandWhitelist is a useful tool to help determine which commands show up in the command auto-complete and which do not.
 
+## [ConditionalEvents](https://www.spigotmc.org/resources/conditionalevents-custom-actions-for-specific-events-1-8-1-20.82271/)
+
+This plugin packs a lot of power, allowing us to do more things based on [PAPI](#placeholderapi) variables.
+
 ## [ConsoleSpamFix](https://www.spigotmc.org/resources/console-spam-fix.18410/)
 
-The name is self expanitory.
+The name is self expanitory - it helps makes console a little bit more readable.
 
 ## [CoreProtect](https://www.spigotmc.org/resources/coreprotect.8631/)
 
