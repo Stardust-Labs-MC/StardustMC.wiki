@@ -1,18 +1,18 @@
 # Important Server Information
 
-Java/Bedrock IP: `IP goes here`
+**Java/Bedrock IP:** `stardustmc.net`
 
-Bedrock Port: `------`
+**Bedrock Port:** `19132`
 
-Server is running on version: `1.19.4`
+**Server Java version:** `1.19.4`
+\* Players can join 1.19-1.20.x!
 
-Required Bedrock version to join StardustMC: `latest`
+**Server Bedrock version:** `latest`
 
-**Daily Server Restart:** 12 AM EST | 4 PM UTC
+**Bi-Daily Server Restart:** <time>00:00</time> EST & <time>12:00</time> EST
 
-Server Location: `Ashburn, VA, USA`
-
-[Test your ping here!](https://bloom.host/locations/) (Look for your ping under `Ashburn, VA (US)`.
+**Server Location:** `Ashburn, VA, USA`
+\* [Test your ping here!](https://bloom.host/locations/) Look for `Ashburn, VA (US)`
 
 # World Border Sizes
 
@@ -24,7 +24,7 @@ Server Location: `Ashburn, VA, USA`
 
 60k by 60k blocks (-30,000 to 30,000)
 
-## The End (Locked as of June 21st, 2023)
+## The End (Locked from July 28 to August 28)
 
 60k by 60k blocks (-30,000 to 30,000)
 
@@ -32,26 +32,34 @@ Server Location: `Ashburn, VA, USA`
 
 [Incendium Optional Resource Pack](https://modrinth.com/resourcepack/incendium-optional-resourcepack)
 
+[Gamemode4 Resource Pack](https://gm4.co/modules/resource-pack)
+
 [Omni-Biome Name Fix](https://modrinth.com/resourcepack/stardust-biome-name-fix) (If you are using a mod that display biome names)
 
 # Basic FAQ
 
 **Q: Can I do ____?**
 
-**A:** As long as it follows the rules, and *all players involved and affected are okay with it*, sure! You can do anything from starting a friendly war, creating a nether hub, starting a community game/contest.
+**A:** As long as it follows the rules, and *all players involved and affected are okay with it*, sure! You can do anything from starting a friendly war, creating a nether hub, to starting a community game/contest.
 
-**Q: Are minimaps allowed? Will there be a live map?**
+**Q:** Are minimaps allowed? Will there be a live map?**
 
-**A:** Normal client-side minimaps are allowed. And yes, there will be a live map this season! You can find the live map here:
+**A:** Normal client-side minimaps are allowed. And yes, there will be a live map this season! You can find the live map [here](https://map.stardustmc.net)
 
-**Q:** 
+**Q:** How does the Shopping District work?
 
-**A:** 
+**A:** You can read about it [here](https://github.com/Stardust-Labs-MC/StardustMC/wiki/%5B07%5D-Shopping-District)
 
-**Q:** 
+# Gamerules
 
-**A:** 
+Since a lot of gamerules are overridden my certain plugins, and some aren't important to the average player, only the important ones are listed.
 
-**Q:** 
-
-**A:** 
+- **disableRaids** - :x:
+- **doFireTick** - :heavy_check_mark:
+- **doPatrolSpawning** - :heavy_check_mark:
+- **doWardenSpawning** - :heavy_check_mark:
+- **keepInventory** - :x:
+- **lavaSourceConversion** - :x:
+- **maxEntityCramming** - 24
+- **playersSleepingPercentage** - 100 (overruled by a plugin - the more players sleeping, the faster night is sped up)
+- **waterSourceConversion** - :heavy_check_mark:
