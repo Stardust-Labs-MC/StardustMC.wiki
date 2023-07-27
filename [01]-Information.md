@@ -5,6 +5,7 @@
 **Bedrock Port:** `19132`
 
 **Server Java version:** `1.19.4`
+
 \* Players can join 1.19-1.20.x!
 
 **Server Bedrock version:** `latest`
@@ -12,23 +13,24 @@
 **Bi-Daily Server Restart:** <time>00:00</time> EST & <time>12:00</time> EST
 
 **Server Location:** `Ashburn, VA, USA`
+
 \* [Test your ping here!](https://bloom.host/locations/) Look for `Ashburn, VA (US)`
 
 # World Border Sizes
 
-## The Overworld
+### The Overworld
 
 100k x 100k blocks (-60,000 to 60,000)
 
-## The Nether
+### The Nether
 
 60k by 60k blocks (-30,000 to 30,000)
 
-## The End (Locked from July 28 to August 28)
+### The End (Locked from July 28 to August 28)
 
 60k by 60k blocks (-30,000 to 30,000)
 
-# Recommended but Optional Resource Packs
+# Recommended (Optional) Resourcepacks
 
 [Incendium Optional Resource Pack](https://modrinth.com/resourcepack/incendium-optional-resourcepack)
 
