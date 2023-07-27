@@ -18,7 +18,7 @@
 
 ## The Overworld
 
-120k x 120k blocks (-60,000 to 60,000)
+100k x 100k blocks (-60,000 to 60,000)
 
 ## The Nether
 
