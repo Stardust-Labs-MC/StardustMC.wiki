@@ -64,7 +64,7 @@ To use it, enter the subway station, and simply step on the track that is labell
 
 ## Shopping
 
-When entering a player's shop, you will find one or more **Chest Shops**. These are either chests, barrels, or shulker boesx with a hologram above it. That hologram will display the item it is selling, as well as the buy and sell price.
+When entering a player's shop, you will find one or more **Chest Shops**. These are either chests, barrels, or shulker boxes with a hologram above it. That hologram will display the item it is selling, as well as the buy and sell price.
 
 *Chest Shop selling a diamond for 20★, and buying for 10★*
 ![Chest Shop](shopping_chest.png)
