@@ -54,7 +54,7 @@ Armor Stand Editor has a quite self-explanitory name. Instructions on how to use
 
 ## [BetterLogStrip](https://www.spigotmc.org/resources/betterlogstrip.99456/)
 
-BetterLogStrip helps prevent you from accidentally stripping your logs! In order to actually strip logs, you need to be shifting.
+BetterLogStrip helps prevent you from accidentally stripping your logs! In order to actually strip logs, you need to be shifting. This plugin also adds in some stonecutter recipes when you input logs or wood into it.
 
 ## [Custom Discs](https://github.com/Navoei/CustomDiscs)
 
