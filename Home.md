@@ -10,5 +10,5 @@ Here you will find detailed information on the server rules, list of datapacks a
 Miraheze/MediaWiki has a lot of functionality that we simply do not need. Github's markdown syntax works perfect, and we don't need to have Tera do a ton of extra work for us! Additionally, Miraheze has had a *lot* of hiccoughs in its management, and we would rather not use them any more than we have to for now.
 
 ## What will be different than the previous season of StardustMC?
-*__A lot__*. Not only are we much more prepared (6+ months?), but we have a better machine to hsot it on, and put a lot of thought into everything. We hope you enjoy!
+*__A lot__*. Not only are we much more prepared (6+ months?), but we have a better machine to host it on, and put a lot of thought into everything. We hope you enjoy!
 
