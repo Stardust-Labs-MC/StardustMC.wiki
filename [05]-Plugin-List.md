@@ -99,6 +99,7 @@ RealEstate is an add-on to [GriefDefender](#griefdefender) that allows players t
 ## [Rotation Wrench](https://www.spigotmc.org/resources/rotation-wrench-survival-friendly-block-rotation.80166/)
 
 Rotation Wrench provides a player-friendly debug stick to rotate blocks such as terracotta, chests, banners, stairs, and more. The crafting recipe is in the image below!
+
 ![RotationWrenchRecipe](https://github.com/Stardust-Labs-MC/StardustMC/assets/22802219/8a78e574-e0fa-4a34-9ca8-0a4e51410618)
 
 ## [Shulker Backpacks](https://www.spigotmc.org/resources/shulker-backpacks-1-13-1-19.67466/)
