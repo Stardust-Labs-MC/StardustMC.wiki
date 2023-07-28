@@ -175,7 +175,7 @@ GDHooks is a [GriefDefender](#griefdefender) add-on designed to extend its suppo
 
 ImageFrame allows for the importing of images into the game, able to be placed like maps! It not only works with images, but GIFs as well.
 
-![Maxwell](patron_imageframe.png)
+![Maxwell](patron_imageframe.gif)
 
 ## [LiteBans](https://www.spigotmc.org/resources/litebans.3715/)
 

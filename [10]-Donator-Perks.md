@@ -17,4 +17,4 @@ As a thank you for being subscribed to the [Stardust Labs' Patreon](https://www.
   - 2 requests: Flamekeeper
 
 *Example of an Image Frame*
-![Maxwell](patron_imageframe.png)
+![Maxwell](patron_imageframe.gif)
