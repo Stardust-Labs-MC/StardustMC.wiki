@@ -78,6 +78,10 @@ Kuma & Catter
 
 Emma (Management), Birch (Advanced plugin help)
 
+#### Security
+
+Birch, Glitch, Naomi
+
 #### Building
 
 Sarc (Shopping District), Mac (Shopping District), Whale (Lobby), Glitch (Lobby), Tera (Shopping District Tower), BluVibes (Spawn Terraforming)
