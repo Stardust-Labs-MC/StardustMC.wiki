@@ -141,7 +141,7 @@ This is how custom heads are obtainable in StardustMC for this season. Below are
 
 ## [Rebalanced Loot](https://modrinth.com/datapack/rebalanced-loot)
 
-This pack makes Vanilla loot tables a lot more exciting to come across.
+This pack makes Vanilla loot tables a lot more exciting to come across. (Special thanks to Apollo for making a custom version with trims)
 
 ## [Refined Advancements](https://www.planetminecraft.com/data-pack/refined-advancements/)
 
@@ -151,7 +151,7 @@ Better connects the Vanilla advancements and adds some new helpful ones of its o
 
 ## [Scorched](https://www.planetminecraft.com/data-pack/scorched-desert-expansion/)
 
-Mainly a QoL pack to deserts, you will find better Vanilla Desert Pyramids and Wells, as well as a handful of new mobs and biomes.
+Mainly a QoL pack to deserts, you will find better Vanilla Desert Pyramids and Wells, as well as a handful of new mobs and biomes. (Special thanks to LimeSplatus for making a custom version with trims)
 
 [**Wiki**](https://modrinth.com/datapack/scorched)
 

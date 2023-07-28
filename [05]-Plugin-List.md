@@ -154,6 +154,10 @@ The name is self expanitory - it helps makes console a little bit more readable.
 
 CoreProtect is a *very* powerful plugin which allows moderators to view the history of all block breaks/places, block entity interactions, and much more. This is how we find out who griefed your base!
 
+# [Custom Jumppads](https://www.spigotmc.org/resources/custom-jumppads-1-8-1-19.44876/)
+
+A self-explanitory name, this plugin allows for very customizable jump pads.
+
 ## [Denizen](https://www.spigotmc.org/resources/denizen.21039/)
 
 Although Denizen is a powerful scripting plugin, StardustMC is only using it to do simple things, such as make NPCs from [Citizens](#citizens) sit down.
@@ -174,7 +178,7 @@ ImageFrame allows for the importing of images into the game, able to be placed l
 
 ## [LiteBans](https://www.spigotmc.org/resources/litebans.3715/)
 
-LiteBans is the plugins used for handling moderation: bans, kicks, mutes, warns, etc. It even has a neat web interface!
+LiteBans is the plugin used for handling moderation: bans, kicks, mutes, warns, etc. It even has a neat web interface!
 
 ## [LuckPerms](https://www.spigotmc.org/resources/luckperms.28140/)
 
@@ -253,6 +257,10 @@ Vault is a core plugin that almost every other plugin that might touch economy/c
 ## [Voicechat Interaction Paper](https://github.com/iGalaxyYT/voicechat-interaction-paper)
 
 An Paper port for [Voicechat Interaction](https://github.com/henkelmax/voicechat-interaction) that allows talking with [Simple Voice Chat](#simple-voice-chat) to activate sculk sensors.
+
+## [WorldEdit](https://enginehub.org/worldedit)
+
+WorldEdit is the go-to plugin for large-scale building, terraforming, and more.
 
 ## [WorldGuard](https://enginehub.org/worldguard)
 
