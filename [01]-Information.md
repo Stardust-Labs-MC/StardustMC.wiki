@@ -65,3 +65,23 @@ Since a lot of gamerules are overridden by certain plugins, and some aren't impo
 - **maxEntityCramming** - 24
 - **playersSleepingPercentage** - 100 (overruled by a plugin - the more players sleeping, the faster night is sped up)
 - **waterSourceConversion** - :heavy_check_mark:
+
+# Credits
+
+Thanks to a ton of people for getting StardustMC up and running!
+
+#### Development
+
+Kuma & Catter
+
+#### Assistance
+
+Emma (Management), Birch (Advanced plugin help)
+
+#### Building
+
+Sarc (Shopping District), Mac (Shopping District), Whale (Lobby), Glitch (Lobby), Tera (Shopping District Tower), BluVibes (Spawn Terraforming)
+
+#### Miscellaneous
+
+Star & Botany (For greenlighting the project and use of logo), tons of plugin/datapack developers (For all of the tech support along the way)
