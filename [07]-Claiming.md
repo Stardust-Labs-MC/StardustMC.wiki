@@ -18,7 +18,7 @@ In order to prevent players from being able to claim as much as they wish, there
 
 How to get claim blocks:
 - New players start with 300 blocks
-- 100 blocks are awarded per hour of playtime
+- 120 blocks are awarded per hour of playtime
 - Purchasing blocks via `/buyclaimblocks` or at the [Admin Shop](https://github.com/Stardust-Labs-MC/StardustMC/wiki/%7B05%5D-Shopping-District#abstract-purchases)
 
 ## Advanced
