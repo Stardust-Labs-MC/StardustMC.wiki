@@ -171,6 +171,10 @@ An addon to Structory that specializes in unique towers scattered through all 3 
 
 Most of the custom biomes found in the overworld on StardustMC will be from Terralith!
 
+## [Terralith Biome Saplings](https://modrinth.com/datapack/terralith-biome-saplings)
+
+This simple add-on allows for Terralith's custom trees to be regrown in their respective biomes.
+
 [**Wiki**](https://stardustlabs.miraheze.org/wiki/Terralith)
 
 ## [Towns & Towers](https://www.planetminecraft.com/data-pack/towns-amp-towers-structure-overhaul/)
