@@ -2,7 +2,7 @@
 
 **Java/Bedrock IP:** `stardustmc.net`
 
-**Bedrock Port:** `19132`
+**Bedrock Port:** `19133`
 
 **Server Java version:** `1.19.4`
 
