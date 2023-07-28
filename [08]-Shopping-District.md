@@ -127,10 +127,10 @@ Abstract things such as homes and claim blocks can be purchased both with comman
 | Item | Price | Command |
 | :---: | :---: | :---: |
 | Claim Block | 1★ | `/buyblocks` |
-| Home 2 | 300★ | `/buyhome2` |
-| Home 3 | 600★ | `/buyhome3` |
-| Home 4 | 900★ | `/buyhome4` |
-| Home 5 | 1200★ | `/buyhome5` |
+| Home 2 | 500★ | `/buyhome2` |
+| Home 3 | 1000★ | `/buyhome3` |
+| Home 4 | 1500★ | `/buyhome4` |
+| Home 5 | 2000★ | `/buyhome5` |
 
 ### Custom Discs
 
