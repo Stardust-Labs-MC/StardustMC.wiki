@@ -54,7 +54,7 @@
 
 # Gamerules
 
-Since a lot of gamerules are overridden my certain plugins, and some aren't important to the average player, only the important ones are listed.
+Since a lot of gamerules are overridden by certain plugins, and some aren't important to the average player, only the important ones are listed.
 
 - **disableRaids** - :x:
 - **doFireTick** - :heavy_check_mark:
