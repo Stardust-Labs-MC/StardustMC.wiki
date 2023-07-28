@@ -2,6 +2,8 @@
 
 As a thank you for being subscribed to the [Stardust Labs' Patreon](https://www.patreon.com/stardustlabs) or [StardustMC Ko-Fi](https://ko-fi.com/kumatose_bear), we have provided a couple extra perks, such as cosmetics! This also applies to people who have supported via the [Stardust Labs Ko-Fi](https://ko-fi.com/stardustlabs) page.
 
+\*Note: the custom discs are not yet implimented. More info to come!
+
 - Fancy role representing your patron level
 - Change your nickname with `/nick`
 - Ride other players with `/ride` and `/shakeitoff`
