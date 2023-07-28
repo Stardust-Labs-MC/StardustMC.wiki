@@ -248,7 +248,7 @@ TAB allows for absolutely *beautiful* dynamic tab lists!
 
 ## [Themis](https://www.spigotmc.org/resources/themis-anti-cheat-1-17-1-20-bedrock-support-paper-compatibility-free-optimized.90766/)
 
-Themis is an anti-cheat plugin that stops a wide list of hacks.
+Themis is an anti-cheat plugin that stops a wide list of hacks. Enabled for Bedrock users.
 
 ## [Vault](https://www.spigotmc.org/resources/vault.34315/)
 
