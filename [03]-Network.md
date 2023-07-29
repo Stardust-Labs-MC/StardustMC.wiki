@@ -124,6 +124,10 @@ ProtocolLib is another essential plugin that helps out with the Minecraft protoc
 
 ServerSelectorX is what allows for our nicely made server selector (clock), which has great configuration for the free version.
 
+### [SimpleSit](https://www.spigotmc.org/resources/simple-sit-spigot-bukkit-1-8-8-through-1-19.14706/)
+
+A simple `/sit` command to have fun in the lobby with.
+
 ### [TAB](https://modrinth.com/plugin/tab-was-taken)
 
 TAB allows for absolutely *beautiful* dynamic tab lists!
