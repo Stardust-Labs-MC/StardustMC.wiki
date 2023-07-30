@@ -105,6 +105,9 @@ To access the shop, click on the container as if you were going to open it. Depe
 
 5. Congrats, enjoy your new shop!
 
+A couple of other notes:
+- To add a player to your shop, stand inside of it and do `/arm addmember [player]`
+
 ## Admin Shop
 
 The shopping district's Admin Shop is located at **Boulevard of Broken Dreams 5**, right across from the mini shopping district tutorial.
