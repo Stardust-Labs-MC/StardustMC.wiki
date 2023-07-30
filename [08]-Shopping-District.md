@@ -107,6 +107,7 @@ To access the shop, click on the container as if you were going to open it. Depe
 
 A couple of other notes:
 - To add a player to your shop, stand inside of it and do `/arm addmember [player]`
+- To see your profits, do `/checkprofits`
 
 ## Admin Shop
 
