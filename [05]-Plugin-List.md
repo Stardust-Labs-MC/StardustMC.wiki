@@ -251,6 +251,10 @@ TAB allows for absolutely *beautiful* dynamic tab lists!
 
 Themis is an anti-cheat plugin that stops a wide list of hacks. Enabled for Bedrock users.
 
+## [TreasureMapsPlus](https://hangar.papermc.io/Machine_Maker/TreasureMapsPlus)
+
+A simple plugin to reduce the lag spikes caused by trasure maps.
+
 ## [Vault](https://www.spigotmc.org/resources/vault.34315/)
 
 Vault is a core plugin that almost every other plugin that might touch economy/currency will rely on.
