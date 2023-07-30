@@ -113,7 +113,7 @@ A couple of other notes:
 
 The shopping district's Admin Shop is located at **Boulevard of Broken Dreams 5**, right across from the mini shopping district tutorial.
 
-[INSERT IMAGE HERE]
+![Admin Shop](shopping_admin.png)
 
 ### Selling Items
 
@@ -123,6 +123,11 @@ To earn more money, you can sell valuable resources for Starz to the admins. Pri
 | :---: | :---: |
 | Diamond | 10★ |
 | Netherite Scrap | 25★ |
+| Raw Iron Block | 3★ |
+| Raw Gold Block | 5★ |
+| Heart of the Sea | 20★ |
+| Echo Shard | 20★ |
+| Enchanted Golden Apple | 65★ |
 
 ### Abstract Purchases
 
