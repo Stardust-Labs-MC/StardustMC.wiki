@@ -21,7 +21,7 @@ How to get claim blocks:
 - 120 blocks are awarded per hour of playtime
   - GriefDefender's system of accrued blocks is different. You will get a twelfth (1/12) of the accrued claim blocks every 5 minutes
   - So with 120 blocks being awarded per hour, its 10 blocks every 5 minutes
-- Purchasing blocks via `/buyclaimblocks` or at the [Admin Shop](https://github.com/Stardust-Labs-MC/StardustMC/wiki/%7B05%5D-Shopping-District#abstract-purchases)
+- Purchasing blocks via `/buyclaimblocks` or at the [Admin Shop](https://github.com/Stardust-Labs-MC/StardustMC/wiki/%7B05%5D-Shopping-District#buying-items)
 
 ## Advanced
 

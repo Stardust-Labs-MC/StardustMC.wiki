@@ -8,7 +8,7 @@ When you spawn in, you'll be right by the Shopping District. You can't leave by 
 
 Once you escape into the wilderness, you'll want to save your spot so you don't lose it when you die. Use `/sethome [name]` to set your home, and `/home [name]` to teleport back to it. You can view all your homes by doing `/homes`.
 
-You may notice that you only have 1 home. That is intended! If you want more, you will have to purchase them. You can get up to 5 total, and can view prices at the [Admin Shop](https://github.com/Stardust-Labs-MC/StardustMC/wiki/%7B05%5D-Shopping-District#abstract-purchases).
+You may notice that you only have 1 home. That is intended! If you want more, you will have to purchase them. You can get up to 5 total, and can view prices at the [Admin Shop](https://github.com/Stardust-Labs-MC/StardustMC/wiki/%7B05%5D-Shopping-District#buying-items).
 
 ## Teleportation
 

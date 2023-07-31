@@ -19,8 +19,8 @@ In Season 2, we are using a virtual currency called **Starz** (★). All players
 What can you do with Starz?
 - Purchase things at the [Shopping District](#shopping)
 - Buy your own [shop plot](#creating-a-shop)
-- Buy more [homes](#abstract-purchases)
-- Purchase [claim blocks](#abstract-purchases)
+- Buy more [homes](#buying-items)
+- Purchase [claim blocks](#buying-items)
 - Pay other players (`/pay [user] [amount]`)
 
 How do you get Starz?
@@ -129,13 +129,14 @@ To earn more money, you can sell valuable resources for Starz to the admins. Pri
 | Echo Shard | 20★ |
 | Enchanted Golden Apple | 65★ |
 
-### Abstract Purchases
+### Buying Items
 
-Abstract things such as homes and claim blocks can be purchased both with commands, or at the shop.
+Abstract things such as homes and claim blocks can be purchased both with commands, or at the shop along with other items.
 
 | Item | Price | Command |
 | :---: | :---: | :---: |
-| Claim Block | 1★ | `/buyblocks` |
+| Netherite Upgrade Smithing Template | 250★ | N/A |
+| Claim Block | 0.5★ | `/buyblocks` |
 | Home 2 | 500★ | `/buyhome` |
 | Home 3 | 1000★ | `/buyhome` |
 | Home 4 | 1500★ | `/buyhome` |
@@ -143,4 +144,4 @@ Abstract things such as homes and claim blocks can be purchased both with comman
 
 ### Custom Discs
 
-[INFO NEEDED]
+More info about this soon!
