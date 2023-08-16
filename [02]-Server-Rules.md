@@ -54,6 +54,7 @@ If a player is suspected of griefing, please report it to and available Stardust
 
 - Major Griefing: lava-casting, water-casting, tnt someone's base/farm, spawn-trapping players from portals
 - Minor Griefing: causing small destruction towards a player's base/farm
+  - This includes stealing (taking things without asking) in player-built areas that are unclaimed
 
 ### Spamming
 - It is okay to chat in-game if you are in a call/voice chat. However, please moderate how many messages you send so it doesn't negatively affect other players.
