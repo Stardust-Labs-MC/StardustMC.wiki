@@ -45,6 +45,7 @@ Below is a __non-exclusive__ list of what is and what is not allowed on Stardust
 * Build hacks that grant an unfair advantage
   * Example is auto-bridge
 * Baritone or any similar botting
+  * This includes the use of macros
 * Hacked clients
 * Movement, fly, speed hacks
 
@@ -58,3 +59,14 @@ If a player is suspected of griefing, please report it to and available Stardust
 - It is okay to chat in-game if you are in a call/voice chat. However, please moderate how many messages you send so it doesn't negatively affect other players.
 - Unrelated advertising is not allowed.
 - Repeatedly sending the same message multiple times within a short span will result in you being temporarily muted.
+
+### Usage of Alt Accounts
+Alts should only be used for AFKing at farms. There is *no limit* on alt accounts at the moment, but alts should not be used to gain an unfair advantage (such as bypassing RTP/TPA cooldowns, buying shop plots, giving Starz). If you would want to use your alt to play instead of using your main account, please contact a StardustMC Admin.
+
+Prohibited usage for alts:
+- Bypassing RTP/TPA cooldowns
+- Using them for additional home slots
+- Giving out Starz to other accounts
+- Buying shop plots
+- Anything not on this list that could be seen as gaining an unfair advantage
+  - Contact a StardustMC Admin if you're unsure what constitutes as an unfair advantage
