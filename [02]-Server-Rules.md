@@ -36,6 +36,9 @@ Below is a __non-exclusive__ list of what is and what is not allowed on Stardust
   * Usage of TNT duping for tunnel bores are allowed (max 5 modules per player)
 * Freecam*
   * *Usage of Freecam is only allowed for getting different perspectives, screenshots, or zooming out.
+* Client Item Sorters
+  * Ex.: The mod [Inventory Profiles Next](https://modrinth.com/mod/inventory-profiles-next) has modules to sort items
+    * Note: You will be flagged by the anti-cheat, so please use caution
 
 ### Prohibited
 * Duping items and blocks
