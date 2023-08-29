@@ -28,7 +28,7 @@
 
 ### The End (Locked from July 28 to August 28)
 
-60k by 60k blocks (-30,000 to 30,000)
+30k by 30k blocks (-15,000 to 15,000)
 
 # Recommended (Optional) Resourcepacks
 
