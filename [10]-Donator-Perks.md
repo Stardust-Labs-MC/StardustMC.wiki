@@ -8,6 +8,9 @@ As a thank you for being subscribed to the [Stardust Labs' Patreon](https://www.
 - Change your nickname with `/nick`
 - Ride other players with `/ride` and `/shakeitoff`
 - Request an Image Frame (see image at bottom of page)
+  - As of August, 29th, 2023: for the image frame request:
+    - You can get one small map of the image
+    - A larger size map of the image you requested (max dimensions: 4 x 4)
 - Custom pets
   - 1 max: Blaze, Sentry, Donator
   - 2 max: Inferno, Overlord
