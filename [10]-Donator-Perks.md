@@ -6,7 +6,7 @@ As a thank you for being subscribed to the [Stardust Labs' Patreon](https://www.
 
 - Fancy role representing your patron level
 - Change your nickname with `/nick`
-- Ride other players with `/ride` and `/shakeitoff`
+- Ride other players with `/ride`
 - Request an Image Frame (see image at bottom of page)
   - As of August, 29th, 2023: for the image frame request:
     - You can get one small map of the image
