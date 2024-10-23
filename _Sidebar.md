@@ -2,6 +2,7 @@
 * [Home](https://github.com/Stardust-Labs-MC/StardustMC/wiki)
 
 **StardustMC Season 2**
+* [World Downloads](https://github.com/Stardust-Labs-MC/StardustMC/wiki/StardustMC-World-Downloads)
 * [Basic Server Info](https://github.com/Stardust-Labs-MC/StardustMC/wiki/%5B01%5D-Information)
 * [Rules](https://github.com/Stardust-Labs-MC/StardustMC/wiki/%5B02%5D-Server-Rules)
 * [The Network](https://github.com/Stardust-Labs-MC/StardustMC/wiki/%5B03%5D-Network)
